@@ -1,4 +1,3 @@
-# Creating a basic addon
 ULTRAKIT aims to make addon creation as simple as possible. The following instructions detail the process of creating an addon project, with subsequent pages describing how to add custom content to your addon.
 
 ## Prerequisites
