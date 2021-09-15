@@ -3,7 +3,7 @@ ULTRAKIT aims to make addon creation as simple as possible. The following instru
 ## Prerequisites
 Creating an addon requires the following:
 - Unity 2019.4, and some familiarity with its interface
-- Some way of editing lua code
+- Some way of editing lua (Visual Studio Code recommended)
 - A release of ULTRAKIT
 
 ## Project creation (images needed)
