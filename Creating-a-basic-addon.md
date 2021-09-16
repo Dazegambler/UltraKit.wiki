@@ -23,4 +23,4 @@ Before we can add content to our addon, we first need to create our AddonData. T
 
 And thats it! Your addon is now created and ready to be loaded into the game. Simply select the addon data and press Export Addon, and place the resulting file into the AssetBundles directory of your ULTRAKILL installation.
 
-**You can press the F8 key to reload all AssetBundles while the game is running.**
+**NOTE:** You can press the F8 key to reload all AssetBundles while the game is running.
