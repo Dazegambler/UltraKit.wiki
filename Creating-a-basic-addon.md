@@ -1,10 +1,12 @@
+**NOTE: DO NOT GET YOUR ULTRAKIT PAGE FROM THE RELEASES PAGE YET! THE TEST BUILD THAT ALLOWS ADDON DEVELOPMENT IS [HERE](https://github.com/Dazegambler/UltraKit/tree/main/build)** 
+
 ULTRAKIT aims to make addon creation as simple as possible. The following instructions detail the process of creating an addon project, with subsequent pages describing how to add custom content to your addon.
 
 ## Prerequisites
 Creating an addon requires the following:
 - Unity 2019.4, and some familiarity with its interface
 - Some way of editing lua (Visual Studio Code recommended)
-- A build of ULTRAKIT **NOTE: DO NOT GET THIS FROM THE RELEASES PAGE YET! THE TEST BUILD THAT ALLOWS ADDON DEVELOPMENT IS [HERE](https://github.com/Dazegambler/UltraKit/tree/main/build)** 
+- [A build of ULTRAKIT](https://github.com/Dazegambler/UltraKit/tree/main/build)
 
 ## Project creation (images needed)
 **NOTE:** This process will probably be simplified in future with a template project.
