@@ -1,4 +1,4 @@
-**NOTE: DO NOT GET YOUR ULTRAKIT BUILD FROM THE RELEASES PAGE YET! THE TEST BUILD THAT ALLOWS ADDON DEVELOPMENT IS IN THE REPO ITSELF. DOWNLOAD THE SOURCE CODE AND USE THE BUILD FOLDER** 
+**NOTE: DO NOT GET YOUR ULTRAKIT BUILD FROM THE RELEASES PAGE YET! THE TEST BUILD THAT ALLOWS ADDON DEVELOPMENT IS IN THE REPO ITSELF. CLONE THE REPO AND USE THE BUILD FOLDER** 
 
 ULTRAKIT aims to make addon creation as simple as possible. The following instructions detail the process of creating an addon project, with subsequent pages describing how to add custom content to your addon.
 
