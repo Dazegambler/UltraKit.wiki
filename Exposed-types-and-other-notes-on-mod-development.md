@@ -60,7 +60,7 @@ Exposed Unity structs/enums:
 * SpriteSortPoint
 
 ## Note on the Player class
-The Player class refers to the player instance. Its public properties and methods are:
+The Player static refers to the player instance. Its public properties and methods are:
 * `Transform head`
 * `Transform body`
 * `Rigidbody rigidbody`
