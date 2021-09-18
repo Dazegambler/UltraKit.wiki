@@ -1,0 +1,75 @@
+There is no documentation for UltraKit as of now.
+
+## Types that are fully exposed and usable by Lua:
+
+(p) denotes a proxy class, which may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
+For proxy classes it is recommended to read the files yourself and see if they can provide what you need. For example, to find out how Raycasts work one should use the search function in this repository to find the definition for Raycasts in the appropriate file (in this case UKStaticPhysics.cs).
+
+Ultrakit's own classes:
+* Player (p)
+    * A very important class - more information on the bottom of the page.
+
+Exposed Ultrakill classes:
+* NewMovement
+* StyleHUD
+* ScanningStuff
+* Enemy (p)
+* CameraController (p)
+* Projectile (p)
+* The types and methods of the non-proxy Ultrakill classes can be found by decompiling Ultrakill's Assembly-CSharp.dll file.
+
+Exposed Unity classes:
+* Camera
+* Texture2D
+* Sprite
+* Collision
+* ParticleSystem
+* SpriteRenderer
+* TrailRenderer
+* MeshRenderer
+* LineRenderer
+* RenderTexture
+* Animator (p)
+* AudioSource (p)
+* Collider (p)
+* Light (p)
+* MeshFilter (p)
+* Rigidbody (p)
+* Transform (p)
+* Component (p)
+* GameObject (p)
+* Object (p)
+* AssetDatabase (p)
+* GameObject (p)
+* Input (p)
+* Physics (p)
+* Random
+* Time
+
+Exposed Unity structs/enums:
+* Vector3
+* Vector2
+* Quaternion
+* Color
+* Mathf
+* Bounds
+* ParticleSystem.EmissionModule
+* SpriteDrawMode
+* SpriteTileMode
+* SpriteMaskInteraction
+* SpriteSortPoint
+
+## Note on the Player class
+The Player class refers to the player instance. Its public properties and methods are:
+* `Transform head`
+* `Transform body`
+* `Rigidbody rigidbody`
+* `CameraController camera`
+* `NewMovement movement`
+* `StyleHUD styleHUD`
+* `ScanningStuff scanningStuff`
+* `bool canSwitchWeapon`
+* `void CameraShake(float amount)` (same as using `Player.camera.CameraShake(float amount)`)
+
+Example usage:
+`Player.rigidbody.velocity = Vector3.up`
