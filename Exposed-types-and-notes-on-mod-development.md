@@ -2,6 +2,8 @@ There is no proper documentation for UltraKit as of now. Currently knowledge of 
 
 ## Types that are fully exposed and usable by Lua:
 
+This is a list of the classes that can be accessed by Lua code. All of them are defined in the [ULTRAKIT.Lua/API/ directory](https://github.com/Dazegambler/UltraKit/tree/main/ULTRAKIT.Lua/API).
+
 **Note:** _(p)_ denotes a proxy class, which may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
 For proxy classes it is recommended to read the files yourself and see if they can provide what you need. For example, to find out how Raycasts work one should use the search function in this repository to find the definition for Raycasts in the appropriate file (in this case UKStaticPhysics.cs).
 
