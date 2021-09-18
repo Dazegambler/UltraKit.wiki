@@ -1,8 +1,8 @@
-There is no documentation for UltraKit as of now.
+There is no proper documentation for UltraKit as of now. Currently knowledge of Unity scripting is essential as the interactions between one's Lua code and the game (as in the Unity scene) happen with little to no abstraction.
 
 ## Types that are fully exposed and usable by Lua:
 
-(p) denotes a proxy class, which may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
+**Note: **(p) denotes a proxy class, which may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
 For proxy classes it is recommended to read the files yourself and see if they can provide what you need. For example, to find out how Raycasts work one should use the search function in this repository to find the definition for Raycasts in the appropriate file (in this case UKStaticPhysics.cs).
 
 Ultrakit's own classes:
