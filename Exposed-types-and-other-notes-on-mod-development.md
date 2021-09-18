@@ -2,20 +2,20 @@ There is no proper documentation for UltraKit as of now. Currently knowledge of 
 
 ## Types that are fully exposed and usable by Lua:
 
-**Note: **(p) denotes a proxy class, which may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
+**Note:** _(p)_ denotes a proxy class, which may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
 For proxy classes it is recommended to read the files yourself and see if they can provide what you need. For example, to find out how Raycasts work one should use the search function in this repository to find the definition for Raycasts in the appropriate file (in this case UKStaticPhysics.cs).
 
 Ultrakit's own classes:
-* Player (p)
+* Player _(p)_
     * A very important class - more information on the bottom of the page.
 
 Exposed Ultrakill classes:
 * NewMovement
 * StyleHUD
 * ScanningStuff
-* Enemy (p)
-* CameraController (p)
-* Projectile (p)
+* Enemy _(p)_
+* CameraController _(p)_
+* Projectile _(p)_
 * The types and methods of the non-proxy Ultrakill classes can be found by decompiling Ultrakill's Assembly-CSharp.dll file.
 
 Exposed Unity classes:
@@ -29,20 +29,20 @@ Exposed Unity classes:
 * MeshRenderer
 * LineRenderer
 * RenderTexture
-* Animator (p)
-* AudioSource (p)
-* Collider (p)
-* Light (p)
-* MeshFilter (p)
-* Rigidbody (p)
-* Transform (p)
-* Component (p)
-* GameObject (p)
-* Object (p)
-* AssetDatabase (p)
-* GameObject (p)
-* Input (p)
-* Physics (p)
+* Animator _(p)_
+* AudioSource _(p)_
+* Collider _(p)_
+* Light _(p)_
+* MeshFilter _(p)_
+* Rigidbody _(p)_
+* Transform _(p)_
+* Component _(p)_
+* GameObject _(p)_
+* Object _(p)_
+* AssetDatabase _(p)_
+* GameObject _(p)_
+* Input _(p)_
+* Physics _(p)_
 * Random
 * Time
 
