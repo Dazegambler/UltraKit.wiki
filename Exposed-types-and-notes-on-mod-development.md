@@ -45,8 +45,8 @@ Exposed Unity classes:
 * GameObject _(p)_
 * Input _(p)_
 * Physics _(p)_
-* Random
-* Time
+* Random _(p)_
+* Time _(p)_
 
 Exposed Unity structs/enums:
 * Vector3
