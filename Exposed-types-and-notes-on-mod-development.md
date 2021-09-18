@@ -7,7 +7,7 @@ For proxy classes it is recommended to read the files yourself and see if they c
 
 Ultrakit's own classes:
 * Player _(p)_
-    * A very important class - more information on the bottom of the page.
+    * A very important class - more information on the bottom of the page [(or click here)](#playernote).
 
 Exposed Ultrakill classes:
 * NewMovement
@@ -59,7 +59,7 @@ Exposed Unity structs/enums:
 * SpriteMaskInteraction
 * SpriteSortPoint
 
-## Note on the Player class
+## Note on the Player class <a name="playernote"></a>
 The Player static refers to the player instance. Its public properties and methods are:
 * `Transform head`
 * `Transform body`
