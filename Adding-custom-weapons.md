@@ -1,20 +1,20 @@
 **NOTE:** Make sure you have created an addon as per the previous page before following these instructions!
 
-# Registering a custom weapon
+## Registering a custom weapon
 Registering a custom weapon is very simple.
 1) Inside your addons' content folder, right click > ULTRAKIT > New Weapon.
 2) Fill in the fields of the weapon object, up to Variants.
 
 In ULTRAKIT, a Weapon is simply a collection of its variants. These variants are just prefabs, which are enabled/disabled when the weapon is equipped/unequipped. Therefore, to have a functioning weapon, we need to create the variants.
 
-# Setting up the camera
+## Setting up the camera
 Before creating our variant, we need a way to preview what it will look like in-game.
 1) Your unity scene should have a Main Camera object inside it. Select this camera and ensure that its position is set to 0, 0, 0.
 2) Set the cameras' FOV Axis to Vertical, and FOV to 90.
 
 Now, when you are ready to preview your weapon, click on the 'Game' tab towards the top of the window. You may want to save the scene (CTRL + S) after doing this step.
 
-# Creating a variant prefab
+## Creating a variant prefab
 We are going to create a simple cube weapon as a demonstration.
 1) In the unity Hierarchy, right click on an empty space > Create > Empty GameObject. This will contain your weapon model, as well as any other GameObjects that the weapon script will need to access
 2) Ensure that this empty GameObject is set to the same position as the Main Camera. (0, 0, 0 if you were following the previous section.) 
