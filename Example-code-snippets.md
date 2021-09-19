@@ -1,4 +1,4 @@
-###Make an enemy explode by clicking on it
+### Make an enemy explode by clicking on it
 ```lua
 fireBind = Input.Bind {
     Key = Keybinds.Fire1
