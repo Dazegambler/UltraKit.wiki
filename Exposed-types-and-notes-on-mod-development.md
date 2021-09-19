@@ -1,6 +1,6 @@
 There is no proper documentation for UltraKit as of now. Currently knowledge of Unity scripting is essential as the interactions between one's Lua code and the game (as in the Unity scene) happen with little to no abstraction. Using the [UnityExplorer](https://github.com/sinai-dev/UnityExplorer) program to see how objects in the game are laid out may prove advantageous when implementing more complex functionality for your mods.
 
-This is more of a reference than a beginner's guide. To see how to utilize these in practice, refer to the [Example Lua code](https://github.com/Dazegambler/UltraKit/wiki/Example-Lua-code) page.
+**This page is more of a reference than a beginner's guide. To see how to utilize these in practice, refer to the [Example Lua code](https://github.com/Dazegambler/UltraKit/wiki/Example-Lua-code) page.**
 
 ## Types that are fully exposed and usable by Lua:
 
