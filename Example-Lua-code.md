@@ -46,8 +46,8 @@ function Update(deltatime)
     print(coolCube.gameObject.name .. " is the real king!")
 end
 ```
-In this example the object hierarchy would look like this:
-![Object hierarchy](https://cdn.discordapp.com/attachments/878296767974748170/889180388306604042/unknown.png)
+In this example the object hierarchy would look like this:   
+![Object hierarchy](https://cdn.discordapp.com/attachments/878296767974748170/889180388306604042/unknown.png)    
 Where "Addon root" is the object in which Lua script runs.
 ## Make an enemy explode by clicking on it
 ```lua
