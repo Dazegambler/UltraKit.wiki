@@ -55,3 +55,4 @@ function OnDisable()
 end
 ```
 You should now have a weapon that fires revolver beams.
+Continue reading further on the next wiki page, [Exposed types and notes on mod development](https://github.com/Dazegambler/UltraKit/wiki/Exposed-types-and-notes-on-mod-development).
