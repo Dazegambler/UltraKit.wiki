@@ -12,13 +12,19 @@ enemyLayerMask = Physics.CreateLayerMask("EnemyTrigger")
 -- Read more about Ultrakill's Layers in the "Layers" page.
 function Update(deltatime)
     if fireBind.wasPressedThisFrame then
-		-- For information on what types and methods Ultrakit's Lua scripts can access, refer to the wiki page
-		-- "Exposed types and notes on mod development"
-        hitcastResult = Physics.Raycast(Player.head.position + Player.head.forward, Player.head.forward, Mathf.infinity, enemyLayerMask)
+        -- For information on what types and methods Ultrakit's Lua scripts can access, refer to the wiki page
+        -- "Exposed types and notes on mod development"
+        hitcastResult =
+            Physics.Raycast(
+            Player.head.position + Player.head.forward,
+            Player.head.forward,
+            Mathf.infinity,
+            enemyLayerMask
+        )
 
-		-- HitcastResult's properties are point, normal, transform, gameObject, enemy and projectile.
-		-- The last two refer to Ultrakill's own classes of the respective names
-		if hitcastResult.enemy ~= nil then
+        -- HitcastResult's properties are: point, normal, transform, gameObject, enemy, projectile.
+        -- The last two refer to Ultrakill's own classes of the respective names
+        if hitcastResult.enemy ~= nil then
             hitcastResult.enemy.Explode()
         end
     end
