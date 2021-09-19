@@ -10,5 +10,5 @@
 [basicaddon]: https://github.com/Dazegambler/UltraKit/wiki/Creating-a-basic-addon
 [customweap]: https://github.com/Dazegambler/UltraKit/wiki/Adding-custom-weapons
 [exposedtypes]: https://github.com/Dazegambler/UltraKit/wiki/Exposed-types-and-notes-on-mod-development
-[examplecode]: https://github.com/Dazegambler/UltraKit/wiki/Example-code-snippets
+[examplecode]: https://github.com/Dazegambler/UltraKit/wiki/Example-Lua-code
 [layers]: https://github.com/Dazegambler/UltraKit/wiki/Layers
