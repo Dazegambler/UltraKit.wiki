@@ -2,8 +2,8 @@
 - [Home][home]
 - [Creating a basic addon][basicaddon]
 - [Creating a custom weapon][customweap]
-- [Exposed types and notes on mod development][exposedtypes]
 - [Example Lua code][examplecode]
+- [Exposed types and notes on mod development][exposedtypes]
 - [Layers][layers]
 
 [home]: https://github.com/Dazegambler/UltraKit/wiki
