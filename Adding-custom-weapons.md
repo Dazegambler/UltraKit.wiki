@@ -28,3 +28,30 @@ This is our variant fully created. Now, we simply need to add it to our Weapon.
 3) Increase the 'Size' of the Variants list on the weapon asset you created earlier. Drag the variant prefab into the newly created slot.
 
 And thats done! If you export your mod and load it into the game, there should be a newly created Cube weapon!
+
+## Adding some code
+1) Add a UKScript component to the weapon and create a new Lua file inside your addon's folder. 
+2) Drag the Lua file into the 'source code' slot in the component.
+3) Add this to the Lua file to this:
+```lua
+fireBind = Input.Bind{
+  Key = Keybinds.Fire1
+}
+
+function OnEnable()
+
+end
+
+function Update(deltatime)
+  if fireBind.wasPressedThisFrame then
+    rb = AssetDatabase.Create("RevolverBeam")
+    rb.transform.position = Player.head.position
+    rb.transform.rotation = Player.head.rotation
+  end
+end
+
+function OnDisable()
+
+end
+```
+You should now have a weapon that fires revolver beams.
