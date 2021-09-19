@@ -31,6 +31,7 @@ Exposed Unity classes:
 * MeshRenderer
 * LineRenderer
 * RenderTexture
+* AnimationCurve
 * Animator _(p)_
 * AudioSource _(p)_
 * Collider _(p)_
