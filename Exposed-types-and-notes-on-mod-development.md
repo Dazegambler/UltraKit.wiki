@@ -1,5 +1,7 @@
 There is no proper documentation for UltraKit as of now. Currently knowledge of Unity scripting is essential as the interactions between one's Lua code and the game (as in the Unity scene) happen with little to no abstraction. Using the [UnityExplorer](https://github.com/sinai-dev/UnityExplorer) program to see how objects in the game are laid out may prove advantageous when implementing more complex functionality for your mods.
 
+This is more of a reference than a beginner's guide. To see how to utilize these in practice, refer to the [Example Lua code](https://github.com/Dazegambler/UltraKit/wiki/Example-Lua-code) page.
+
 ## Types that are fully exposed and usable by Lua:
 
 This is a list of the classes that can be accessed by Lua code. It is possible for this list to be out of date, as new types are being added into UltraKit with a rapid pace. All of the types usable by Lua are defined in the [ULTRAKIT.Lua/API/ directory](https://github.com/Dazegambler/UltraKit/tree/main/ULTRAKIT.Lua/API). UKLuaAPI.cs contains all non-proxy, fully exposed types.
@@ -19,6 +21,21 @@ Exposed Ultrakill classes:
 * CameraController _(p)_
 * Projectile _(p)_
 * The types and methods of the non-proxy Ultrakill classes can be found by decompiling Ultrakill's Assembly-CSharp.dll file.
+
+MonoBehaviour functions:
+* `Start()`
+* `Update(float deltatime)`
+* `LateUpdate(float deltatime)`
+* `FixedUpdate()`
+* `OnEnable()`
+* `OnDisable()`
+* `OnDestroy()`
+* `OnCollisionEnter(Collision other)`
+* `OnCollisionStay(Collision other)`
+* `OnCollisionExit(Collision other)`
+* `OnTriggerEnter(Collider other)`
+* `OnTriggerStay(Collider other)`
+* `OnTriggerExit(Collider other)`
 
 Exposed Unity classes:
 * Camera
@@ -73,6 +90,3 @@ The Player static refers to the player instance. Its public properties and metho
 * `ScanningStuff scanningStuff`
 * `bool canSwitchWeapon`
 * `void CameraShake(float amount)` (same as using `Player.camera.CameraShake(float amount)`)
-
-Example usage:
-`Player.rigidbody.velocity = Vector3.up`
