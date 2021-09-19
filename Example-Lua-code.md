@@ -55,9 +55,6 @@ fireBind = Input.Bind {
     Key = Keybinds.Fire1
 }
 
-function OnEnable()
-end
-
 enemyLayerMask = Physics.CreateLayerMask("EnemyTrigger")
 -- This could also be represented as enemyLayerMask = 4096, which is an integer representation of the layer 12.
 -- Read more about Ultrakill's Layers in the "Layers" page.
@@ -79,9 +76,6 @@ function Update(deltatime)
             hitcastResult.enemy.Explode()
         end
     end
-end
-
-function OnDisable()
 end
 ```
 
