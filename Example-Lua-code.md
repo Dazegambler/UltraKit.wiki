@@ -55,9 +55,11 @@ fireBind = Input.Bind {
     Key = Keybinds.Fire1
 }
 
-enemyLayerMask = Physics.CreateLayerMask("EnemyTrigger")
--- This could also be represented as enemyLayerMask = 4096, which is an integer representation of the layer 12.
+-- This is effectively the same as 'enemyLayerMask = 4096'. 
+-- 4096 is integer representation of the layer 12, which has the string name "EnemyTrigger".
 -- Read more about Ultrakill's Layers in the "Layers" page.
+enemyLayerMask = Physics.CreateLayerMask("EnemyTrigger")
+
 function Update(deltatime)
     if fireBind.wasPressedThisFrame then
         -- For information on what types and methods Ultrakit's Lua scripts can access, refer to the wiki page
