@@ -13,6 +13,7 @@ function OnEnable()
     -- transform.Find() is useful for getting references to GameObjects and transforms.
     -- Read about how it works: https://docs.unity3d.com/ScriptReference/Transform.Find.html
     coolCube = transform.Find("Cool Cube")
+    coolCube.parent = nil
 
     -- Unlike in Unity, all methods for getting components in Ultrakit's Lua
     -- use the string name of the component for the argument.
@@ -45,7 +46,9 @@ function Update(deltatime)
     print(coolCube.gameObject.name .. " is the real king!")
 end
 ```
-
+In this example the object hierarchy would look like this:
+![Object hierarchy](https://cdn.discordapp.com/attachments/878296767974748170/889180388306604042/unknown.png)
+Where "Addon root" is the object in which Lua script runs.
 ## Make an enemy explode by clicking on it
 ```lua
 fireBind = Input.Bind {
