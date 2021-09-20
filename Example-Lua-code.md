@@ -62,7 +62,7 @@ enemyLayerMask = Physics.CreateLayerMask("EnemyTrigger")
 
 function Update(deltatime)
     if fireBind.wasPressedThisFrame then
-        -- For information on what types and methods Ultrakit's Lua scripts can access, refer to the wiki page
+        -- For information on what types and methods Ultrakit's Lua scripts can access, refer to the wiki page:
         -- "Exposed types and notes on mod development"
         hitcastResult =
             Physics.Raycast(
