@@ -5,7 +5,7 @@
 beepSound = nil
 coolCube = nil
 light = nil
--- It is however good for your sanity when your project gets bigger
+-- It is however good for your sanity as your project gets bigger
 -- as you can see at a glance see the variables available to you
 -- instead of going to Mordor and back to find where they're defined.
 
