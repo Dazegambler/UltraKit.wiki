@@ -82,6 +82,7 @@ Exposed Unity structs/enums:
 ## UltraKit's own static classes
 ### The Player class <a name="player"></a>
 The Player static refers to the player instance. Its public properties and methods are:
+* `bool exists`
 * `Transform head`
 * `Transform body`
 * `Rigidbody rigidbody`
