@@ -1,5 +1,6 @@
-**NOTE:** This tutorial is going to be focused on teaching non-programmers how to script in Lua. If its too basic / not basic enough, please let us know!
 WIP page
+**NOTE:** This tutorial is going to be focused on teaching non-programmers how to script in Lua. If its too basic / not basic enough, please let us know!
+
 
 
 # Introduction
