@@ -9,9 +9,9 @@ This is a list of the classes that can be accessed by Lua code. It is possible f
 **Note:** _(p)_ denotes a proxy class. Proxy classes may not have every function and property exposed, or has altered function signatures for Lua combability reasons. 
 For proxy classes it is recommended to read the files yourself and see if they can provide what you need. For example, to find out how Raycasts work one should use the search function in this repository to find the definition for Raycasts in the appropriate file (in this case UKStaticPhysics.cs).
 
-Ultrakit's own classes:
-* Player _(p)_
-    * A very important class - more information on the bottom of the page [(or click here)](#playernote).
+Ultrakit's own classes (click for documentation):
+* [Player _(p)_](#player).
+* [Registry](#registry)
 
 Exposed Ultrakill classes:
 * NewMovement
@@ -79,7 +79,8 @@ Exposed Unity structs/enums:
 * SpriteMaskInteraction
 * SpriteSortPoint
 
-## Note on the Player class <a name="playernote"></a>
+## UltraKit's own static classes
+### The Player class <a name="player"></a>
 The Player static refers to the player instance. Its public properties and methods are:
 * `Transform head`
 * `Transform body`
@@ -90,3 +91,12 @@ The Player static refers to the player instance. Its public properties and metho
 * `ScanningStuff scanningStuff`
 * `bool canSwitchWeapon`
 * `void CameraShake(float amount)` (same as using `Player.camera.CameraShake(float amount)`)
+
+### The Registry class <a name="registry"></a>
+The Registry is a key-value dictionary for sharing values between Lua files and other mods. There are two registries, the mod-specific registry and the global registry. The global registry is shared between all mods and should only be used for cross-mod communication, as otherwise a conflict could arise where two mods are trying to save a value into the same key. The mod-specific registry isn't shared between mods.   
+Registries aren't saved between sessions and are cleared on addon reload.
+`DynValue` represents any type usable in the Lua code, even Unity components.
+* `Set(string name, DynValue value)`
+* `Get(string name, DynValue value)`
+* `SetGlobal(string name, DynValue value)`
+* `GetGlobal(string name, DynValue value)`
