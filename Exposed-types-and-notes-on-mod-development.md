@@ -93,10 +93,11 @@ The Player static refers to the player instance. Its public properties and metho
 * `void CameraShake(float amount)` (same as using `Player.camera.CameraShake(float amount)`)
 
 ### The Registry class <a name="registry"></a>
-The Registry is a key-value dictionary for sharing values between Lua files and other mods. There are two registries, the mod-specific registry and the global registry. The global registry is shared between all mods and should only be used for cross-mod communication, as otherwise a conflict could arise where two mods are trying to save a value into the same key. The mod-specific registry isn't shared between mods.   
-Registries aren't saved between sessions and are cleared on addon reload.
-`DynValue` represents any type usable in the Lua code, even Unity components.
+The Registry is a key-value dictionary for sharing values between Lua files and other mods. There are two registries, the mod-specific registry and the global registry. The global registry is shared between all mods and should only be used for cross-mod communication, as otherwise a conflict could arise where two mods are trying to save a value into the same key. The mod-specific registry isn't shared between mods. Registries aren't saved between sessions and are cleared on addon reload.
+
+The public methods of Registry are:
 * `Set(string name, DynValue value)`
 * `Get(string name, DynValue value)`
 * `SetGlobal(string name, DynValue value)`
 * `GetGlobal(string name, DynValue value)`
+`DynValue` represents any type usable in the Lua code, even Unity components.
