@@ -101,5 +101,12 @@ The public methods of Registry are:
 * `Registry.Set(string name, DynValue value)`
 * `Registry.Get(string name, DynValue value)`
 * `Registry.SetGlobal(string name, DynValue value)`
-* `Registry.GetGlobal(string name, DynValue value)`
+* `Registry.GetGlobal(string name, DynValue value)`    
+
 `DynValue` represents any type usable in the Lua code, even Unity components.
+
+Example usage of the Registry class:
+```lua
+Registry.Set("playerTransform", Player.transform)
+print(Registry.Get("playerTransform").position)
+````
