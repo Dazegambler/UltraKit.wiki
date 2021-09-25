@@ -12,6 +12,7 @@ For proxy classes it is recommended to read the files yourself and see if they c
 Ultrakit's own classes (click for documentation):
 * [Player _(p)_](#player)
 * [Registry](#registry)
+* [FileLoader](#fileloader]
 * AssetDatabase (TODO: docs for this)
 
 Exposed Ultrakill classes:
@@ -98,10 +99,10 @@ The Player static refers to the player instance. Its public properties and metho
 The Registry is a key-value dictionary for sharing values between Lua files and other mods. There are two registries, the mod-specific registry and the global registry. The global registry is shared between all mods and should only be used for cross-mod communication, as otherwise a conflict could arise where two mods are trying to save a value into the same key. The mod-specific registry isn't shared between mods. Registries aren't saved between sessions and are cleared on addon reload.
 
 The public methods of Registry are:
-* `Registry.Set(string name, DynValue value)`
-* `Registry.Get(string name, DynValue value)`
-* `Registry.SetGlobal(string name, DynValue value)`
-* `Registry.GetGlobal(string name, DynValue value)`    
+* `DynValue Registry.Set(string name, DynValue value)`
+* `DynValue Registry.Get(string name, DynValue value)`
+* `DynValue Registry.SetGlobal(string name, DynValue value)`
+* `DynValue Registry.GetGlobal(string name, DynValue value)`    
 
 `DynValue` represents any type usable in the Lua code, even Unity components.
 
@@ -109,4 +110,39 @@ Example usage of the Registry class:
 ```lua
 Registry.Set("playerTransform", Player.transform)
 print(Registry.Get("playerTransform").position)
+````
+
+### The FileLoader class <a name="fileloader"></a>
+FileLoader lets the addon access files in its folder in <Ultrakill>/Addons/Resources/. 
+
+The public methods of Registry are:
+* `Texture2D LoadTexture(string path)`
+* `Sprite LoadSprite(string path)`
+* `Sprite SpriteFromBase64(string base64)`
+* `string LoadText(string path)`
+* `void LoadClip(string path)`
+* `void LoadClip(string path, string key)`
+* `AudioClip RetrieveClip()`
+* `AudioClip RetrieveClip(string key)`
+
+`LoadClip()` is asynchronous and does not return a value. You can retrieve the loaded AudioClip with RetrieveClip(), e.g. inside the `Update()` function. `LoadClip()` and `RetrieveClip()` use a queue, where using the retrieve function returns the first loaded and unretrieved audio clip. `LoadClip(string key)` and `RetrieveClip(string key)` use a dictionary, where the AudioClip is set to the same key. This key is removed upon retrieval.
+
+Example of audio loading using the queueing method:
+
+```lua
+audioClip = nil
+soundPlayed = false
+
+function OnEnable()
+	LoadAudio("boom.wav")
+end
+
+function Update()
+	if audioClip == nil then
+		audioClip = FileLoader.RetrieveClip()
+	elseif soundPlayed == false then
+		transform.GetComponent("AudioSource").PlayOneShot(audioClip)
+		soundPlayed = true
+	end 
+end
 ````
