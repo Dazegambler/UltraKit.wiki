@@ -115,7 +115,7 @@ print(Registry.Get("playerTransform").position)
 ### The FileLoader class <a name="fileloader"></a>
 FileLoader lets the addon access files in its folder in <Ultrakill>/Addons/Resources/. 
 
-The public methods of Registry are:
+The public methods of FileLoader are:
 * `Texture2D LoadTexture(string path)`
 * `Sprite LoadSprite(string path)`
 * `Sprite SpriteFromBase64(string base64)`
