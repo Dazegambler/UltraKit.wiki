@@ -10,7 +10,7 @@ This is a list of the classes that can be accessed by Lua code. It is possible f
 For proxy classes it is recommended to read the files yourself and see if they can provide what you need. For example, to find out how Raycasts work one should use the search function in this repository to find the definition for Raycasts in the appropriate file (in this case UKStaticPhysics.cs).
 
 Ultrakit's own classes (click for documentation):
-* [Player _(p)_](#player)
+* [Player](#player)
 * [Registry](#registry)
 * [FileLoader](#fileloader)
 * AssetDatabase (TODO: docs for this)
