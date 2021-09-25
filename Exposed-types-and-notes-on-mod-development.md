@@ -22,7 +22,8 @@ Exposed Ultrakill classes:
 * Enemy _(p)_
 * CameraController _(p)_
 * Projectile _(p)_
-* The types and methods of the non-proxy Ultrakill classes can be found by decompiling Ultrakill's Assembly-CSharp.dll file.
+
+The public fields and methods of the non-proxy Ultrakill classes can be found by decompiling Ultrakill's Assembly-CSharp.dll file.
 
 MonoBehaviour functions:
 * `Start()`
