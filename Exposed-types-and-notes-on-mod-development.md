@@ -51,6 +51,11 @@ Exposed Unity classes:
 * LineRenderer
 * RenderTexture
 * AnimationCurve
+* Image
+* Camera
+* Texture2D
+* AudioSource
+* AudioClip
 * Animator _(p)_
 * AudioSource _(p)_
 * Collider _(p)_
@@ -75,6 +80,7 @@ Exposed Unity structs/enums:
 * Color
 * Mathf
 * Bounds
+* Rect
 * ParticleSystem.EmissionModule
 * SpriteDrawMode
 * SpriteTileMode
