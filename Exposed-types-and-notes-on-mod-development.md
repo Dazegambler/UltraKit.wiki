@@ -113,7 +113,7 @@ print(Registry.Get("playerTransform").position)
 ````
 
 ### The FileLoader class <a name="fileloader"></a>
-FileLoader lets the addon access files in its folder in <Ultrakill>/Addons/Resources/. 
+FileLoader lets the addon access files in its folder in \<Ultrakill\>/Addons/Resources/. 
 
 The public methods of FileLoader are:
 * `Texture2D LoadTexture(string path)`
