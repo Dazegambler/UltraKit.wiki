@@ -12,7 +12,7 @@ For proxy classes it is recommended to read the files yourself and see if they c
 Ultrakit's own classes (click for documentation):
 * [Player _(p)_](#player)
 * [Registry](#registry)
-* [FileLoader](#fileloader]
+* [FileLoader](#fileloader)
 * AssetDatabase (TODO: docs for this)
 
 Exposed Ultrakill classes:
