@@ -141,7 +141,7 @@ audioClip = nil
 soundPlayed = false
 
 function OnEnable()
-	LoadAudio("boom.wav")
+	LoadClip("boom.wav")
 end
 
 function Update()
